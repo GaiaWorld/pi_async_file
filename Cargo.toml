@@ -1,6 +1,6 @@
 [package]
 name = "pi_async_file"
-version = "0.8.0"
+version = "0.9.0"
 authors = ["zuon<zuon@yinengyun.com>"]
 edition = "2018"
 description = "A async file tools library."
@@ -10,7 +10,7 @@ keywords = ["pi", "async", "future", "file", "fs"]
 
 [dependencies]
 parking_lot = "0.12"
-pi-async-rt = "0.3"
+pi-async-rt = "0.5"
 crossbeam-utils = "0.8"
 sysinfo = "0.29"
 normpath = "1.3"
